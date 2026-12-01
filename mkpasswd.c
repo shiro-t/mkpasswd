@@ -39,6 +39,8 @@ void printhelp(void)
 {
     fprintf( stderr, "\nusage: mkpasswd [args] [num]\n"
                          "  where arguments are:\n"
+                         "    -2        (Enable had alternation)\n"
+                         "    -1        (Ignore had alternation (default))\n"
                          "    -l #      (length of password, default = %u )\n"
                          "    -d #      (min # of digits, default = %u )\n"
                          "    -c #      (min # of lowercase chars, default = %u )\n"
