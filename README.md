@@ -14,6 +14,11 @@ usage: mkpasswd [options] [num]
     -s #      (min # of special chars, default = 1 )
    num        repeat num times
 
+$ mkpasswd
+ha3{RNcU
+
+$ mkpasswd -2 -l 10 -s 0
+0xntjZpcYq
 
 $ mkpasswd -l 20 20
 BiWRjfqbmh}G)D;MCBd4
@@ -36,6 +41,8 @@ PDKPoEfhXdjUh.u#sA8-
 I7ODEPsgBJwxyvqv:_,G
 RHhgYkGycDAedV_0Yd:"
 5HLLYdpgjbcPZyi/EB=>
+
+
 ```
 
 ## How to build
